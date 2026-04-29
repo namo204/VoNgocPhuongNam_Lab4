@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "31392287851",
+    "project_id": "namtdmu-f7c31",
+    "storage_bucket": "namtdmu-f7c31.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31392287851:android:090188725da68ceb59352e",
+        "android_client_info": {
+          "package_name": "com.example.vongocphuongnam_lab4"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "31392287851-mcj6c08kag6asufivbe6gotp5mj1lja0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-ZSVI4LIrAYMhnyvDUqtb5hcHZPFJgJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "31392287851-mcj6c08kag6asufivbe6gotp5mj1lja0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
